@@ -1,6 +1,6 @@
 # ERICK JAVIER ENRIQUE DELGADO ARENAS
 **Desarrollador Web Full Stack (Java / Spring Boot · React)** · Disponible para Prácticas Preprofesionales / Junior  
-Lima, Perú (Los Olivos / San Isidro) · +51 913 093 241 · erickdaoficial@gmail.com  
+Lima, Perú · +51 913 093 241 · erickdaoficial@gmail.com  
 GitHub: https://github.com/BanyelaneYT · LinkedIn: https://linkedin.com/in/erick-delgado-arenas-126081250
 
 ## PERFIL PROFESIONAL
